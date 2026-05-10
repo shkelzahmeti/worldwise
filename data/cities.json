@@ -1,0 +1,65 @@
+{
+  "cities": [
+    {
+      "id": "166b",
+      "cityName": "Montejo de Tiermes",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2026-05-10T18:22:06.558Z",
+      "notes": "",
+      "position": {
+        "lat": 41.36155205856671,
+        "lng": -3.27392578125
+      }
+    },
+    {
+      "id": "00a5",
+      "cityName": "Madrid",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2026-05-10T18:22:10.943Z",
+      "notes": "",
+      "position": {
+        "lat": 40.432182614992975,
+        "lng": -3.6694335937500004
+      }
+    },
+    {
+      "id": "e822",
+      "cityName": "Barcelona",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2026-05-10T18:22:30.471Z",
+      "notes": "",
+      "position": {
+        "lat": 41.38407539836236,
+        "lng": 2.1739196777343754
+      }
+    },
+    {
+      "id": "e6cb",
+      "cityName": "Begues",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2026-05-10T18:22:34.688Z",
+      "notes": "",
+      "position": {
+        "lat": 41.329531607409386,
+        "lng": 1.9281005859375002
+      }
+    },
+    {
+      "id": "b506",
+      "cityName": "La Llacuna",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2026-05-10T18:22:37.408Z",
+      "notes": "",
+      "position": {
+        "lat": 41.482917884840745,
+        "lng": 1.5133666992187502
+      }
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
